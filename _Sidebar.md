@@ -1,5 +1,3 @@
 # Documentation
 
-***
-
 * [Home](Home)

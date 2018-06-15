@@ -6,5 +6,7 @@ This folder contains all the audio files, which control the playing of sounds an
 Files included:
 
 Audio.cs - contains functions to play sound effects
+
 InterruptMusic.cs - contains functions to stop the music that's currently playing, and contains the volume settings
+
 MusicPlayer.cs - contains functions to play music, and handles the music player

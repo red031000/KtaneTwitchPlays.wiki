@@ -1,0 +1,1 @@
+The main source code repository, it is preferred that all code goes in here, as this allows us to use features of C#7, as opposed to C#4, which the modkit is forced to use
